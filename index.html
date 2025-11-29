@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Responsive Portfolio — Lab 3</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    /* (CSS remains unchanged – only text content modified) */
+    :root{--bg:#0f1724;--card:#0b1220;--muted:#9aa4b2;--accent:#6ee7b7;--accent-2:#7dd3fc;--accent-3:#fca5a5;--glass:rgba(255,255,255,0.03);--radius:1rem;--trans:300ms cubic-bezier(.2,.9,.3,1);font-size:16px;}
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;background:linear-gradient(180deg,#071024 0%,#081229 60%);color:#e6eef6;font-family:'Inter',system-ui;-webkit-font-smoothing:antialiased;line-height:1.45;font-size:1rem;}
+    a{color:inherit;text-decoration:none}
+    .container{width:min(1100px,94%);margin:auto;padding-block:1.25rem;}
+    header{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:0.5rem 0;position:sticky;top:0;z-index:50;backdrop-filter:blur(6px);background:linear-gradient(180deg,rgba(6,10,18,0.35),rgba(6,10,18,0.12));border-bottom:1px solid rgba(255,255,255,0.03);}
+    .brand{display:flex;gap:0.75rem;align-items:center;}
+    .logo{width:3rem;height:3rem;border-radius:0.75rem;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:grid;place-items:center;font-weight:800;color:#06202a;box-shadow:0 6px 18px rgba(0,0,0,0.45);font-size:1.05rem;}
+    .nav-links{display:flex;gap:0.6rem;list-style:none;}
+    .cta{padding:0.5rem 0.9rem;border-radius:0.6rem;background:linear-gradient(90deg,var(--accent),var(--accent-2));color:#051018;font-weight:700;}
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <!-- Header -->
+    <header>
+      <div class="brand">
+        <div class="logo">YD</div>
+        <div>
+          <h1>Rahul Ahirwar</h1>
+          <p class="muted">Portfolio • Web Dev • UI</p>
+        </div>
+      </div>
+
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a href="#contact" class="cta">Hire Me</a>
+    </header>
+
+    <!-- HERO -->
+    <main id="home">
+      <section class="hero">
+        <div class="hero-left">
+          <span class="eyebrow">Hello, I'm</span>
+          <h2>Rahul — Frontend & Full Stack Developer</h2>
+          <p class="desc">
+            I design modern, responsive web experiences using <strong>HTML</strong>, <strong>CSS</strong>, and <strong>JavaScript</strong>.
+          </p>
+          <div><span class="muted">Role:</span><span class="role">Full Stack Developer</span></div>
+        </div>
+
+        <div class="hero-right">
+          <div class="profile">
+            <img src="https://via.placeholder.com/400x400.png?text=Profile" alt="Profile image">
+            <div class="meta">
+              <h3>Rahul G.</h3>
+              <p>Frontend • Node.js • React</p>
+              <div style="margin-top:0.5rem; display:flex; gap:0.4rem;">
+                <span class="chip">Available</span>
+                <span class="chip">Remote</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section id="about">
+        <h3>About Me</h3>
+        <p>I build accessible, responsive web apps with modern UI.</p>
+      </section>
+
+      <!-- Skills -->
+      <section id="skills">
+        <h3>Skills</h3>
+        <p>HTML, CSS, JavaScript, React, Node.js, Git</p>
+      </section>
+
+      <!-- Projects -->
+      <section id="projects">
+        <h3>Projects</h3>
+        <p>Portfolio Website • Todo App • REST API</p>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact">
+        <h3>Contact</h3>
+        <form>
+          <label>Name</label>
+          <input type="text" placeholder="Your name" required>
+          <label>Email</label>
+          <input type="email" placeholder="you@example.com" required>
+          <label>Message</label>
+          <textarea placeholder="Write your message..." required></textarea>
+          <button type="submit" class="cta">Send Message</button>
+        </form>
+      </section>
+
+      <!-- Footer -->
+      <footer>
+        <div>© <strong>Yash Dagar</strong> <span class="muted">• Built with HTML & CSS</span></div>
+        <div class="muted">Made for Web Dev I — Lab 3</div>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>
